@@ -1,0 +1,9 @@
+steps:
+- task: AzureContainerApps@1
+  inputs:
+    # appSourcePath: 'aci-aspnetapp'
+    azureSubscription: '$(Subscription(f799d188-896f-49f2-9ed4-93bbd71fddb2))'
+    acrName: 'acr548595.azurecr.io'
+    imageToDeploy: '$(Registry)/aci-aspnetapp:latest'
+    containerAppName: 'aci-aspnetapp'
+    resourceGroup: 'RG1'
